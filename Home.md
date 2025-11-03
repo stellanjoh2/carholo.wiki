@@ -100,4 +100,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## Links
 
 - [GitHub Repository](https://github.com/stellanjoh2/carholo)
-
